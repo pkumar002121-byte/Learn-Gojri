@@ -1,0 +1,8 @@
+// Newest version when there is internet, the saved copy when there is none or it is slow.
+const C='gojri-1',F=["./", "app.js", "course.js", "fonts.css", "fonts/noto-naskh-arabic-arabic-600-normal.woff2", "fonts/noto-sans-devanagari-devanagari-600-normal.woff2", "fonts/noto-sans-devanagari-devanagari-800-normal.woff2", "fonts/nunito-latin-700-normal.woff2", "fonts/nunito-latin-800-normal.woff2", "fonts/nunito-latin-900-normal.woff2", "fonts/nunito-latin-ext-700-normal.woff2", "fonts/nunito-latin-ext-800-normal.woff2", "fonts/nunito-latin-ext-900-normal.woff2", "fonts/nunito-vietnamese-700-normal.woff2", "fonts/nunito-vietnamese-800-normal.woff2", "fonts/nunito-vietnamese-900-normal.woff2", "hindi.js", "icon-180.png", "icon-192.png", "icon-512.png", "lang.js", "logo.svg", "manifest.webmanifest", "more1.js", "more2.js", "news.js", "newswords.js", "pics.js", "sounds.js", "style.css", "tr.js", "videos.js"];
+self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(F)))});
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('gojri-')&&x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
+self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin)return;
+ e.respondWith((async()=>{const c=await caches.open(C),k=e.request.mode==='navigate'?'./':e.request,old=await c.match(k,{ignoreSearch:true});
+  const net=fetch(e.request.url,{cache:'no-cache'}).then(r=>{if(r.ok)c.put(k,r.clone());return r});if(!old)return net;
+  net.catch(()=>{});return Promise.race([net,new Promise(r=>setTimeout(r,4000))]).then(r=>r&&r.ok?r:old,()=>old)})())});
