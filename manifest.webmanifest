@@ -1,7 +1,7 @@
 {
- "name": "Learn Gojri",
- "short_name": "Learn Gojri",
- "description": "Learn Gojri step by step, in English or Hindi.",
+ "name": "Learn Gojri and Kashmiri",
+ "short_name": "Gojri Kashmiri",
+ "description": "Learn Gojri and Kashmiri step by step, in English or Hindi.",
  "id": "./",
  "start_url": "./",
  "scope": "./",

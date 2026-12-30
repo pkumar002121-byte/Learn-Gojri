@@ -3,6 +3,7 @@ import {UI,H,RH} from './tr.js';
 const D={...H,...UI},cap=s=>s[0].toUpperCase()+s.slice(1);
 export const learnHindi=(en,h)=>{if(h)D[en]??=h};// news lines and news words bring their own Hindi
 export const ruleHindi=p=>RH[p];
+export const learnRule=(en,h)=>{RH[en]=h};
 const t=s=>D[s]??D[cap(s)]??s;
 // texts with numbers or names inside
 const P=[
@@ -34,6 +35,8 @@ const P=[
 [/^\((.+)\)$/,(m,a)=>`(${t(a)})`]];
 export function toHindi(s){const k=s.replace(/\s+/g,' ').trim();if(!/[a-z]/i.test(k))return s;let r=D[k];if(r===undefined)for(const [re,x] of P)if(re.test(k)){r=k.replace(re,x);break}
  if(r===undefined&&/\.$/.test(k)&&D[k.slice(0,-1)])r=D[k.slice(0,-1)]+'।';
+ // the same sentence is known for Gojri
+ if(r===undefined&&k.includes('Kashmiri')){const g=k.replace(/Kashmiri/g,'Gojri'),x=toHindi(g);if(x!==g)r=x.replace(/गोजरी/g,'कश्मीरी')}
  return r===undefined?s:s.match(/^\s*/)[0]+r+s.match(/\s*$/)[0]}
 const NO='.ro,.sd,[lang],script,style',NO_IN='.ro,.sd,body [lang],script,style';// Gojri itself, titles and text that is already Hindi
 function fix(n){if(n.nodeType===3){const p=n.parentElement;if(p&&!p.closest(NO_IN)){const v=toHindi(n.data);if(v!==n.data)n.data=v}return}

@@ -191,3 +191,10 @@ html[lang=hi] .hero h1{font-size:27px;max-width:calc(100% - 150px)}@media(max-wi
 @media(max-width:350px){.ctl button{font-size:14px;padding-inline:2px;line-height:1.2}}
 textarea{font:600 13px/1.35 ui-monospace,Menlo,monospace;width:100%;border:2px solid var(--line);border-radius:14px;padding:10px 12px;background:var(--bg);color:var(--ink);resize:none;overflow-wrap:anywhere;margin:4px 0 12px}#mp{font-size:16px}#move .btn{margin-bottom:18px}
 .inst{background:var(--sel);border-radius:20px;padding:16px;margin:14px 0;display:grid;gap:10px}.inst h2{font-size:21px}.inst ol{margin:0;padding-left:26px;display:grid;gap:6px}
+
+.tw{padding-block:10px}.tong{width:100%}.tong button{flex:1;padding:9px 6px}.intro .tong{max-width:420px;margin-inline:auto}.intro h2{margin:14px 0 0}
+
+.intro .logo.big{width:112px;height:112px}
+@media(min-width:360px){html:not([lang=hi]) .hero h1.long{font-size:28px}}
+@media(max-width:359px){html:not([lang=hi]) .hero h1.long{font-size:24px}}
+@media(max-width:374px){.aw li{flex-wrap:wrap}.aw li>div{flex:1 1 0;min-width:0}.aw li .btn{flex:1 1 100%;max-width:none}}
