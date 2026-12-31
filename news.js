@@ -1,96 +1,99 @@
 // The Gojri news that ships with the app. Replaced every morning.
 // d = date, yt/pdf = evening audio and script, yt2/pdf2 = morning ones, stories = [{h:[Gojri, English, Hindi], l:[[Gojri, English, Hindi], ...]}]. The new words of the day go in newswords.js
 export const NEWS={
- "d":"2026-12-29",
- "yt":"04KOnOHyZs4","pdf":"https://newsonair.gov.in/wp-content/uploads/2026/12/gojriii-1.pdf",
- "yt2":"BmXMpnOG9sI","pdf2":"https://newsonair.gov.in/wp-content/uploads/2026/12/gojri-1015-3.pdf",
+ "d":"2026-12-30",
+ "yt":"-IDuFbFO4eE","pdf":"https://newsonair.gov.in/wp-content/uploads/2026/12/jg-8.pdf",
+ "yt2":"h4T5DVJCb9U","pdf2":"https://newsonair.gov.in/wp-content/uploads/2026/12/SCRIPT-OF-MORNING-GOJRI.pdf",
  "stories":[
-  {"h":["Sonamarg tẽ sailānī mahfūz jāgā pahunchāyā jā rahyā haĩ.", "Tourists are being taken from Sonamarg to safe places.", "सोनमर्ग से सैलानियों को सुरक्षित जगह पहुँचाया जा रहा है।"],"l":[
-   ["Baṛā wazīr Umar Abdullāh ne kahyo je hālāt qābū mā̃ haĩ.", "Chief Minister Omar Abdullah said the situation is under control.", "मुख्यमंत्री उमर अब्दुल्लाह ने कहा कि हालात क़ाबू में हैं।"],
-   ["Bachāo kī ṭīmā̃ musāfirā̃ kī maddat kar rahī haĩ.", "Rescue teams are helping the travellers.", "बचाव की टीमें मुसाफ़िरों की मदद कर रही हैं।"],
-   ["Jahṛā hoṭalā̃ uppar barfānī todā ko khatro hai, wē khālī karāyā jā rahyā haĩ.", "The hotels in danger from snow slides are being emptied.", "जिन होटलों पर हिमस्खलन का ख़तरा है, उन्हें ख़ाली कराया जा रहा है।"],
-   ["Ut tel, khurāk te dawāī much pahunchāī.", "More fuel, food and medicine were sent there.", "वहाँ ईंधन, खाना और दवाई ज़्यादा पहुँचाई गई।"],
-   ["Us ne lokā̃ nā kahyo je afsarā̃ ko sāth dyo.", "He told people to cooperate with the officers.", "उन्होंने लोगों से कहा कि अफ़सरों का साथ दें।"]]},
-  {"h":["Agla panj din ḍāhḍī sardī howe gī.", "The next five days will be very cold.", "अगले पाँच दिन कड़ी सर्दी होगी।"],"l":[
-   ["Rāt ko darjo harārat 5 tẽ 7 ḍigrī ghaṭ howe go.", "The night temperature will fall by 5 to 7 degrees.", "रात का तापमान 5 से 7 डिग्री कम होगा।"],
-   ["2 Janwarī toṛī mausam much khushk rahe go.", "The weather will stay mostly dry until 2 January.", "2 जनवरी तक मौसम ज़्यादातर सूखा रहेगा।"],
-   ["Sonamarg mā̃ sab tẽ much barf hoī, 274 sainṭīmīṭar.", "The most snow fell in Sonamarg, 274 centimetres.", "सोनमर्ग में सबसे ज़्यादा बर्फ़ गिरी, 274 सेंटीमीटर।"],
-   ["Udhampur mā̃ sab tẽ much bārish hoī, 380 milīmīṭar.", "The most rain fell in Udhampur, 380 millimetres.", "उधमपुर में सबसे ज़्यादा बारिश हुई, 380 मिलीमीटर।"],
-   ["Mausam kā afsar Mukhtār Ahmad ne kahyo je uchā ilākā̃ mā̃ barf ḍig sake, khās kar Ḍoḍā te Kishtwāṛ mā̃.", "Weather officer Mukhtar Ahmad said snow can slide down in high areas, specially in Doda and Kishtwar.", "मौसम अधिकारी मुख़्तार अहमद ने कहा कि ऊँचे इलाक़ों में बर्फ़ खिसक सकती है, ख़ासकर डोडा और किश्तवाड़ में।"]]},
-  {"h":["Machhil mā̃ barfānī todā nāl faujī halāk hoyā.", "Soldiers died in a snow slide in Machil.", "माछिल में हिमस्खलन से फ़ौजी मारे गए।"],"l":[
-   ["Machhil Kupwāṛā zilā mā̃ hai.", "Machil is in Kupwara district.", "माछिल कुपवाड़ा ज़िले में है।"],
-   ["LG Manoj Sinhā ne is uppar dukh zāhir kīto.", "LG Manoj Sinha expressed sorrow over this.", "एलजी मनोज सिन्हा ने इस पर दुख जताया।"],
-   ["Us ne kahyo je kaum unhā̃ kī khidmat te qurbānī yād rakhe gī.", "He said the nation will remember their service and sacrifice.", "उन्होंने कहा कि देश उनकी सेवा और क़ुर्बानी याद रखेगा।"],
-   ["Us ne zilā kā afsarā̃ nā kahyo je in kunbā̃ kī maddat karo.", "He told the district officers to help these families.", "उन्होंने ज़िले के अफ़सरों से कहा कि इन परिवारों की मदद करें।"]]},
-  {"h":["Mahārāshṭar kā 20 tẽ 25 sailānī Sonamarg mā̃ phasyā.", "20 to 25 tourists from Maharashtra got stuck in Sonamarg.", "महाराष्ट्र के 20 से 25 सैलानी सोनमर्ग में फँसे।"],"l":[
-   ["Wē ghaṇī barf kī wajah tẽ ek hoṭal mā̃ thā.", "They were in a hotel because of the heavy snow.", "वे तेज़ बर्फ़ की वजह से एक होटल में थे।"],
-   ["Yā gal Mahārāshṭar kā nāib wazīr-e-aʼlā Eknāth Shinde ne kahī.", "Maharashtra's Deputy Chief Minister Eknath Shinde said this.", "यह बात महाराष्ट्र के उप मुख्यमंत्री एकनाथ शिंदे ने कही।"],
-   ["Us ne kahyo je hoṭal mā̃ khāṇo te janreṭar ko tel muk gyo.", "He said the hotel's food and generator fuel had run out.", "उन्होंने कहा कि होटल में खाना और जनरेटर का तेल ख़त्म हो गया।"],
-   ["Us ne wazīr Rājnāth Singh nāl gal kar ke fauj kī maddat mangī.", "He spoke to Minister Rajnath Singh and asked for the army's help.", "उन्होंने मंत्री राजनाथ सिंह से बात करके फ़ौज की मदद माँगी।"]]},
-  {"h":["Umar Abdullāh Gāndarbal gyo.", "Omar Abdullah went to Ganderbal.", "उमर अब्दुल्लाह गांदरबल गए।"],"l":[
-   ["Us ne barf haṭāṇ ko kam dekhyo.", "He looked at the work of removing the snow.", "उन्होंने बर्फ़ हटाने का काम देखा।"],
-   ["Us ne kahyo je Sonamarg kī saṛak wāste hor amlo lāo te kam tez karo.", "He said, put more staff on the Sonamarg road and make the work faster.", "उन्होंने कहा कि सोनमर्ग की सड़क के लिए और कर्मचारी लगाएँ और काम तेज़ करें।"],
-   ["Us ne kahyo je sailānī te ut kā lokā̃ nā khurāk, tel te dawāī mile.", "He said that tourists and local people must get food, fuel and medicine.", "उन्होंने कहा कि सैलानियों और वहाँ के लोगों को खाना, ईंधन और दवाई मिले।"],
-   ["Wo zilā ko haspatāl dekhaṇ bī gyo.", "He also went to see the district hospital.", "वे ज़िला अस्पताल देखने भी गए।"],
-   ["Gadūrā kālaj mā̃ kheḍ kī imārat ko kam ruk gyo tho, us kī tahqīqāt ko hukam ditto.", "Work on a sports building at the Gadoora college had stopped, and he ordered an inquiry into it.", "गदूरा कॉलेज में खेल की इमारत का काम रुक गया था, उन्होंने उसकी जाँच का हुक्म दिया।"]]},
-  {"h":["Rel ne 42 hazār tẽ much musāfir pahunchāyā.", "The railway carried more than 42 thousand passengers.", "रेल ने 42 हज़ार से ज़्यादा मुसाफ़िर पहुँचाए।"],"l":[
-   ["Trai din ghaṇī barf nāl saṛak te jahāz kā safar mā̃ mushkil hoī.", "For three days heavy snow made travel by road and air difficult.", "तीन दिन तेज़ बर्फ़ से सड़क और जहाज़ के सफ़र में मुश्किल हुई।"],
-   ["Relwe ne 26 tẽ 28 Dasambar toṛī 13 khās relā̃ chalāī̃.", "The railway ran 13 special trains from 26 to 28 December.", "रेलवे ने 26 से 28 दिसंबर तक 13 ख़ास रेलें चलाईं।"],
-   ["Vande Bhārat relā̃ bī apṇā waqt uppar chalī̃.", "The Vande Bharat trains also ran on time.", "वंदे भारत रेलें भी अपने समय पर चलीं।"],
-   ["Rel ko amlo ḍāhḍī sardī mā̃ din rāt kam kare.", "The railway staff work day and night in the hard cold.", "रेल के कर्मचारी कड़ी सर्दी में दिन रात काम करते हैं।"]]},
-  {"h":["Do qism ko soyābīn tel bechaṇ uppar pābandī.", "A ban on selling two kinds of soybean oil.", "दो तरह के सोयाबीन तेल की बिक्री पर पाबंदी।"],"l":[
-   ["In kā nā̃ Mughal Chinār te Bhangṛā haĩ.", "Their names are Mughal Chinar and Bhangra.", "इनके नाम मुग़ल चिनार और भंगड़ा हैं।"],
-   ["Khurāk te dawā ko mahkamo kahe je yo tel hun na bikẽ na kaṭṭho karẽ.", "The food and drug department says this oil may not be sold or stored now.", "खाद्य और दवा विभाग कहता है कि यह तेल अब न बेचा जाए, न जमा किया जाए।"],
-   ["Ghāziyābād kī lebārṭarī mā̃ is kā namūnā dekhyā gayā.", "Its samples were tested at a laboratory in Ghaziabad.", "ग़ाज़ियाबाद की प्रयोगशाला में इसके नमूने जाँचे गए।"],
-   ["Riporṭ mā̃ hai je yo tel khāṇ wāste mahfūz ni.", "The report says this oil is not safe to eat.", "रिपोर्ट में है कि यह तेल खाने के लिए सुरक्षित नहीं है।"]]},
-  {"h":["Nawā̃ sāl wāste Jammu mā̃ sakht hukam.", "Strict orders in Jammu for the New Year.", "नए साल के लिए जम्मू में सख़्त हुक्म।"],"l":[
-   ["Yo hukam Jammu kā zilā majisṭreṭ ne ditto.", "The District Magistrate of Jammu gave this order.", "यह हुक्म जम्मू के ज़िला मजिस्ट्रेट ने दिया।"],
-   ["Hoṭal, kalab te khāṇ kī jāgā mā̃ kaimrā chalṇā chāhẽ.", "Cameras must be working in hotels, clubs and eating places.", "होटल, क्लब और खाने की जगहों में कैमरे चलने चाहिएँ।"],
-   ["Taqrīb wāste pahlā̃ ijāzat leṇī hai.", "Permission must be taken first for a function.", "समारोह के लिए पहले इजाज़त लेनी है।"],
-   ["Ag tẽ bachāo ko intizām te mizmānā̃ ko rikārḍ bī rakhṇo hai.", "They must also keep fire safety arrangements and a record of guests.", "आग से बचाव का इंतज़ाम और मेहमानों का रिकॉर्ड भी रखना है।"],
-   ["Lāisans baghair sharāb ni bik sake, te nikkā geḍrā bār mā̃ ni jā sakẽ.", "Alcohol cannot be sold without a licence, and minors cannot go into a bar.", "लाइसेंस के बिना शराब नहीं बिक सकती, और नाबालिग़ बार में नहीं जा सकते।"],
-   ["Nashā kī chīzā̃ rakhṇī te bechṇī manaʼ haĩ.", "Keeping and selling drugs is forbidden.", "नशे की चीज़ें रखना और बेचना मना है।"],
-   ["Yo hukam 1 Janwarī 2027 toṛī hai. Jahṛo ni manne go, us uppar qānūnī kārwāī howe gī.", "This order is until 1 January 2027. Legal action will be taken against anyone who does not obey.", "यह हुक्म 1 जनवरी 2027 तक है। जो नहीं मानेगा, उस पर क़ानूनी कार्रवाई होगी।"]]},
-  {"h":["Patnīṭāp mā̃ siāl ko melo.", "A winter fair at Patnitop.", "पटनीटॉप में सर्दी का मेला।"],"l":[
-   ["Yo melo 2 te 3 Janwarī 2027 nā Patnīṭāp te Sanāsar mā̃ howe go.", "This fair will be at Patnitop and Sanasar on 2 and 3 January 2027.", "यह मेला 2 और 3 जनवरी 2027 को पटनीटॉप और सनासर में होगा।"],
-   ["Ut gīt, kheḍ te ghoṛā kī sawārī howe gī.", "There will be songs, sports and horse riding.", "वहाँ गीत, खेल और घुड़सवारी होगी।"],
-   ["Ḍogrī, Poglī te Pahāṛī gīt suṇāyā jāẽ gā.", "Dogri, Pogli and Pahari songs will be sung.", "डोगरी, पोगली और पहाड़ी गीत सुनाए जाएँगे।"],
-   ["Ilākā ko khāṇo te bāzār bī howe go.", "There will also be local food and a market.", "इलाक़े का खाना और बाज़ार भी होगा।"],
-   ["3 Janwarī nā gulūkār Māsṭar Salīm āwe go te bhangṛo howe go.", "On 3 January the singer Master Saleem will come and there will be bhangra.", "3 जनवरी को गायक मास्टर सलीम आएँगे और भंगड़ा होगा।"],
-   ["Is ko dākhlo muft hai.", "Entry is free.", "इसमें प्रवेश मुफ़्त है।"]]},
-  {"h":["Kho Kho wāste bārā̃ geḍriyā̃ chunī̃.", "Twelve girls were chosen for Kho Kho.", "खो खो के लिए बारह लड़कियाँ चुनी गईं।"],"l":[
-   ["Yē 17 sāl tẽ ghaṭ umar kī haĩ.", "They are under 17 years of age.", "ये 17 साल से कम उम्र की हैं।"],
-   ["Yē Jammu, Bārāmūlā, Ḍoḍā, Udhampur te Baḍgām tẽ haĩ.", "They are from Jammu, Baramulla, Doda, Udhampur and Budgam.", "ये जम्मू, बारामूला, डोडा, उधमपुर और बडगाम से हैं।"],
-   ["Yē sakūlā̃ kī 70wī̃ qaumī kheḍā̃ mā̃ kheḍẽ gī.", "They will play in the 70th national school games.", "ये स्कूलों के 70वें राष्ट्रीय खेलों में खेलेंगी।"],
-   ["Muqābalo 6 tẽ 9 Janwarī 2027 toṛī Bangalūrū mā̃ hai.", "The contest is from 6 to 9 January 2027 in Bengaluru.", "मुक़ाबला 6 से 9 जनवरी 2027 तक बेंगलुरु में है।"]]},
-  {"h":["Sāmbā mā̃ kisānā̃ nā rukkh te fasal kaṭṭhī lāṇ kī tarbiyat.", "Farmers in Samba were trained to grow trees and crops together.", "सांबा में किसानों को पेड़ और फ़सल साथ उगाने की ट्रेनिंग।"],"l":[
-   ["Yā ek din kī workshāp thī, kanḍī ilākā kā kisānā̃ wāste.", "This was a one-day workshop for farmers of the dry Kandi belt.", "यह एक दिन की वर्कशॉप थी, कंडी इलाक़े के किसानों के लिए।"],
-   ["Bohat kisān is mā̃ āyā.", "Many farmers came to it.", "बहुत किसान इसमें आए।"],
-   ["Unhā̃ nā dassyo je is nāl āmdanī wadhe.", "They were told that this raises their income.", "उन्हें बताया गया कि इससे आमदनी बढ़ती है।"],
-   ["Profesar Sanjay Khajūriyā ne workshāp shurū karāī.", "Professor Sanjay Khajuria opened the workshop.", "प्रोफ़ेसर संजय खजूरिया ने वर्कशॉप शुरू कराई।"],
-   ["Kisān Darshan Kumār bī ut bolyo.", "The farmer Darshan Kumar also spoke there.", "किसान दर्शन कुमार भी वहाँ बोले।"]]},
-  {"h":["Mānsar te Basolī mulk kā sayāhatī naqshā uppar āẽ gā.", "Mansar and Basohli will come on the country's tourism map.", "मानसर और बसोहली देश के पर्यटन नक़्शे पर आएँगे।"],"l":[
-   ["Yā gal wazīr Jitendar Singh ne kahī.", "Minister Jitendra Singh said this.", "यह बात मंत्री जितेंद्र सिंह ने कही।"],
-   ["Us ne Mantalāī te Sudh Mahādev ko nā̃ bī liyo.", "He also named Mantalai and Sudh Mahadev.", "उन्होंने मंतलाई और सुध महादेव का नाम भी लिया।"],
-   ["Wo Jammu Kashmīr te Laddākh kā membarā̃ nāl sayāhat kā wazīr Gajendar Singh Shekhāwat nā milyo.", "With members of parliament from Jammu and Kashmir and Ladakh, he met Tourism Minister Gajendra Singh Shekhawat.", "वे जम्मू कश्मीर और लद्दाख के सांसदों के साथ पर्यटन मंत्री गजेंद्र सिंह शेखावत से मिले।"],
-   ["Basolī ko ek asamblī membar bī us nā Dillī mā̃ milyo.", "An assembly member from Basohli also met him in Delhi.", "बसोहली के एक विधायक भी उनसे दिल्ली में मिले।"],
-   ["Us ne Basolī tẽ Mahānpur kī saṛak te Basolī kī rel kī gal kī.", "He talked about the road from Basohli to Mahanpur and the railway to Basohli.", "उन्होंने बसोहली से महानपुर की सड़क और बसोहली की रेल की बात की।"]]},
-  {"h":["Dillī mā̃ qabāilī wirsā kī numāish.", "An exhibition of tribal heritage in Delhi.", "दिल्ली में जनजातीय विरासत की प्रदर्शनी।"],"l":[
-   ["Is mā̃ Jammu Kashmīr kā qabīlā̃ kī chīzā̃ haĩ.", "It has things of the tribes of Jammu and Kashmir.", "इसमें जम्मू कश्मीर के क़बीलों की चीज़ें हैं।"],
-   ["Wazīr Jitendar Singh ne yā numāish shurū kī.", "Minister Jitendra Singh opened this exhibition.", "मंत्री जितेंद्र सिंह ने यह प्रदर्शनी शुरू की।"],
-   ["Qabāilī umūr ko wazīr Jāwed Ahmad Rānā bī ut tho.", "Tribal Affairs Minister Javed Ahmad Rana was also there.", "जनजातीय मामलों के मंत्री जावेद अहमद राणा भी वहाँ थे।"],
-   ["Jitendar Singh ne kahyo je 117 hor barādriyā̃ qabāilī fahrist mā̃ āī̃, chār Jammu Kashmīr kī haĩ.", "Jitendra Singh said 117 more communities came into the tribal list, and four are from Jammu and Kashmir.", "जितेंद्र सिंह ने कहा कि 117 और समुदाय जनजाति सूची में आए, चार जम्मू कश्मीर के हैं।"],
-   ["Us ne kahyo je sarkārī skīmā̃ qabāilī lokā̃ toṛī pahunchṇī chāhẽ.", "He said government schemes should reach tribal people.", "उन्होंने कहा कि सरकारी योजनाएँ जनजातीय लोगों तक पहुँचनी चाहिएँ।"]]},
-  {"h":["Jammu Yūnīwarsiṭī mā̃ LG ko khitāb.", "The LG's speech at Jammu University.", "जम्मू यूनिवर्सिटी में एलजी का भाषण।"],"l":[
-   ["Yo 25wo yādgārī mubāhiso tho.", "This was the 25th memorial debate.", "यह 25वीं यादगारी बहस थी।"],
-   ["Manoj Sinhā ne kahyo je ilākā kā lok hun dahshatgardī mā̃ ni jā rahyā.", "Manoj Sinha said that local people are no longer joining terrorism.", "मनोज सिन्हा ने कहा कि इलाक़े के लोग अब आतंकवाद में नहीं जा रहे।"],
-   ["Us ne kahyo je lokā̃ ko sarkār uppar bharoso wadhyo.", "He said that people's trust in the government has grown.", "उन्होंने कहा कि सरकार पर लोगों का भरोसा बढ़ा है।"],
-   ["Us ne pulis ālā̃ kī bahādrī te qurbānī kī taʼrīf kī.", "He praised the bravery and sacrifice of the police.", "उन्होंने पुलिस वालों की बहादुरी और क़ुर्बानी की तारीफ़ की।"]]},
-  {"h":["Kaṭhūā mā̃ lokā̃ tẽ rāe lī.", "People were asked for their opinion in Kathua.", "कठुआ में लोगों से राय ली गई।"],"l":[
-   ["Zilo 2032 toṛī kī taraqqī ko plān baṇā rahyo hai.", "The district is making a development plan up to 2032.", "ज़िला 2032 तक के विकास की योजना बना रहा है।"],
-   ["Shahrī te kālaj kā tālib-e-ilm is mā̃ āyā.", "Citizens and college students came to it.", "नागरिक और कॉलेज के छात्र इसमें आए।"],
-   ["Zilā ko afsar Rājesh Sharmā ut bolyo.", "The district officer Rajesh Sharma spoke there.", "ज़िला अधिकारी राजेश शर्मा वहाँ बोले।"],
-   ["Us ne kahyo je lokā̃ kī tajwīzā̃ zilā kī dastāwez mā̃ likhī jāẽ gī.", "He said people's suggestions will be written in the district's document.", "उन्होंने कहा कि लोगों के सुझाव ज़िले के दस्तावेज़ में लिखे जाएँगे।"],
-   ["Is tarā̃ kā progrām hor bī howẽ gā.", "More programmes like this will be held.", "ऐसे कार्यक्रम और भी होंगे।"]]}
- ]
-};
+  {"h":["Rajaurī te Pūnch mā̃ chūnā patthar kī nīlāmī.","Limestone auction in Rajouri and Poonch.","राजौरी और पुंछ में चूना पत्थर की नीलामी।"],"l":[
+   ["Kānā̃ kī markazī wizārat ne nīlāmī ko trījo marhalo shurū kīto.","The central mines ministry started the third round of the auction.","केंद्र के खान मंत्रालय ने नीलामी का तीसरा दौर शुरू किया।"],
+   ["Is mā̃ chūnā patthar kā das blāk haĩ.","It has ten limestone blocks.","इसमें चूना पत्थर के दस ब्लॉक हैं।"],
+   ["Chār Anantnāg mā̃, trai Rajaurī mā̃ te trai Pūnch mā̃ haĩ.","Four are in Anantnag, three in Rajouri and three in Poonch.","चार अनंतनाग में, तीन राजौरी में और तीन पुंछ में हैं।"],
+   ["Mahkamā kā sakattar Keshav Chandrā ne yo marhalo shurū karāyo.","The department's secretary Keshav Chandra launched this round.","विभाग के सचिव केशव चंद्रा ने यह दौर शुरू कराया।"],
+   ["Kāghaz jamaʼ karāṇ kī ākhrī tārīkh 15 Farwarī 2027 hai.","The last date to hand in the papers is 15 February 2027.","काग़ज़ जमा कराने की आख़िरी तारीख़ 15 फ़रवरी 2027 है।"]]},
+  {"h":["Mausam sāf hoyo, par sardī wadh sake.","The weather has cleared, but the cold may grow.","मौसम साफ़ हुआ, पर ठंड बढ़ सकती है।"],"l":[
+   ["Ghaṇī bārish te barf tẽ baad asmān sāf hai.","After much rain and snow the sky is clear.","भारी बारिश और बर्फ़ के बाद आसमान साफ़ है।"],
+   ["Agla dinā̃ mā̃ sardī kī lahar ā sake.","A cold wave can come in the next days.","अगले दिनों में शीत लहर आ सकती है।"],
+   ["2 Janwarī nā mausam much khushk rahe go.","On 2 January the weather will stay mostly dry.","2 जनवरी को मौसम ज़्यादातर सूखा रहेगा।"],
+   ["3 Janwarī tẽ mausam badle go.","From 3 January the weather will change.","3 जनवरी से मौसम बदलेगा।"],
+   ["Us rāt uchā ilākā̃ mā̃ halkī barf ho sake.","That night there can be light snow in high areas.","उस रात ऊँचे इलाक़ों में हल्की बर्फ़ हो सकती है।"],
+   ["Yā gal mausam kā mahkamā ne kahī.","The weather department said this.","यह बात मौसम विभाग ने कही।"]]},
+  {"h":["Jammu Srīnagar saṛak uppar nikkī gaḍḍī chal rahī haĩ.","Small vehicles are running on the Jammu Srinagar road.","जम्मू श्रीनगर सड़क पर छोटी गाड़ियाँ चल रही हैं।"],"l":[
+   ["Gaḍḍī donā̃ taraf chal rahī haĩ.","Vehicles are running both ways.","गाड़ियाँ दोनों तरफ़ चल रही हैं।"],
+   ["Hālī thoṛī gaḍḍiyā̃ nā ijāzat hai.","Only a few vehicles are allowed for now.","अभी थोड़ी गाड़ियों को इजाज़त है।"],
+   ["Musāfirā̃ nā kahyo je apṇī lāin mā̃ chalo.","Travellers were told to drive in their own lane.","मुसाफ़िरों से कहा कि अपनी लाइन में चलें।"],
+   ["Ṭrefik kā hukam mannṇā zarūrī haĩ.","It is necessary to obey the traffic orders.","ट्रैफ़िक के हुक्म मानना ज़रूरी है।"]]},
+  {"h":["Pāṇī bahāl karaṇ wāste khās ṭīmā̃.","Special teams to restore the water.","पानी बहाल करने के लिए ख़ास टीमें।"],"l":[
+   ["Ghaṇī barf nāl kaī zilā̃ mā̃ pāṇī band ho gyo tho.","Because of heavy snow the water had stopped in several districts.","भारी बर्फ़ से कई ज़िलों में पानी बंद हो गया था।"],
+   ["Baṛā wazīr Umar Abdullāh ne khās ṭīm lāṇ ko hukam ditto.","Chief Minister Omar Abdullah ordered a special team.","मुख्यमंत्री उमर अब्दुल्ला ने ख़ास टीम लगाने का हुक्म दिया।"],
+   ["Jal Shaktī mahkamo pāip te nahrā̃ kī murammat kar rahyo hai.","The Jal Shakti department is repairing pipes and canals.","जल शक्ति विभाग पाइप और नहरों की मरम्मत कर रहा है।"],
+   ["Pahlā̃ un gharā̃ nā pāṇī mile go jit nuqsān hoyo.","First the homes that had damage will get water.","पहले उन घरों को पानी मिलेगा जहाँ नुक़सान हुआ।"]]},
+  {"h":["Umar Abdullāh ne rāhat kā kam ko jāizo liyo.","Omar Abdullah reviewed the relief work.","उमर अब्दुल्ला ने राहत के काम का जायज़ा लिया।"],"l":[
+   ["Us ne kahyo je kharāb mausam tẽ pahlā̃ barf te pāṇī haṭāo.","He said, remove the snow and water before the next bad weather.","उन्होंने कहा कि ख़राब मौसम से पहले बर्फ़ और पानी हटाओ।"],
+   ["Us ne kahyo je sārī mashīnā̃ nā kam mā̃ lāo.","He said, put all the machines to work.","उन्होंने कहा कि सारी मशीनों को काम में लगाओ।"],
+   ["Asamblī membarā̃ ne saṛak, pāṇī te bijlī kī gal kī.","Assembly members spoke about roads, water and electricity.","विधायकों ने सड़क, पानी और बिजली की बात की।"],
+   ["Baṛā wazīr ne kahyo je yē mushkil pahlā̃ hal howẽ gī.","The Chief Minister said these problems will be solved first.","मुख्यमंत्री ने कहा कि ये मुश्किलें पहले हल होंगी।"],
+   ["Baṛā sakattar Sajjan Singh Yādav ne kahyo je much kam pūro ho gyo.","Chief Secretary Sajjan Singh Yadav said most of the work is complete.","मुख्य सचिव सज्जन सिंह यादव ने कहा कि ज़्यादातर काम पूरा हो गया।"]]},
+  {"h":["Kishtwāṛ mā̃ bijlī 80 tẽ 90 fīsad bahāl.","Electricity is 80 to 90 percent restored in Kishtwar.","किश्तवाड़ में बिजली 80 से 90 फ़ीसद बहाल।"],"l":[
+   ["64 fīḍarā̃ mā̃ tẽ 58 chal rahyā haĩ.","Of 64 power lines, 58 are running.","64 फ़ीडरों में से 58 चल रहे हैं।"],
+   ["Dūr te mushkil ilākā̃ mā̃ kam jārī hai.","Work goes on in far and difficult areas.","दूर और मुश्किल इलाक़ों में काम जारी है।"],
+   ["Mahkamo kahe je bijlī zarūrat jitnī barto.","The department says, use only as much electricity as you need.","विभाग कहता है कि बिजली ज़रूरत जितनी ही बरतो।"],
+   ["Tār ḍigyo dekho te usī waqt dasso.","If you see a fallen wire, tell them at once.","गिरा हुआ तार देखो तो उसी वक़्त बताओ।"]]},
+  {"h":["Jammu kī baṛī nahrā̃ 4 Janwarī tẽ band.","Jammu's big canals close from 4 January.","जम्मू की बड़ी नहरें 4 जनवरी से बंद।"],"l":[
+   ["Har sāl kī safāī te murammat wāste nahrā̃ band howẽ gī.","The canals will close for the yearly cleaning and repair.","हर साल की सफ़ाई और मरम्मत के लिए नहरें बंद होंगी।"],
+   ["Ranbīr, Nawā̃ Partāp te Kaṭhūā kī nahrā̃ in mā̃ haĩ.","The Ranbir, New Pratap and Kathua canals are among them.","रणबीर, नया प्रताप और कठुआ की नहरें इनमें हैं।"],
+   ["Khetī bāṛī kā mahkamā ne bī yā gal mannī.","The farming department also agreed to this.","खेती विभाग ने भी यह बात मानी।"],
+   ["Nahr khulṇ tẽ pahlā̃ sāro kam pūro howe go.","All the work will be finished before the canals open.","नहर खुलने से पहले सारा काम पूरा होगा।"],
+   ["Khulṇ kī tārīkh baad mā̃ dassẽ gā.","They will tell the opening date later.","खुलने की तारीख़ बाद में बताएँगे।"]]},
+  {"h":["Baghair ṭikaṭ safar kā 1843 muāmlā.","1843 cases of travel without a ticket.","बिना टिकट सफ़र के 1843 मामले।"],"l":[
+   ["Jammu rel ḍiwīzan ne trai din khās jānch kī.","The Jammu rail division did a special check for three days.","जम्मू रेल डिवीज़न ने तीन दिन ख़ास जाँच की।"],
+   ["22 lākh rupayā tẽ much jurmāno liyo.","More than 22 lakh rupees was taken in fines.","22 लाख रुपये से ज़्यादा जुर्माना लिया।"],
+   ["Rel ko afsar Uchit Singal kahe je sṭeshan te relā̃ mā̃ hor amlo lāyo.","Railway officer Uchit Singal says more staff were put at stations and on trains.","रेल अफ़सर उचित सिंगल कहते हैं कि स्टेशन और रेलों में और कर्मचारी लगाए।"],
+   ["Musāfirā̃ nā kahyo je sahī ṭikaṭ lo.","Travellers were told to buy the right ticket.","मुसाफ़िरों से कहा कि सही टिकट लो।"]]},
+  {"h":["Pārlīmān ko siāl ko ijlās khatam.","The winter session of Parliament is over.","संसद का सर्दियों का सत्र ख़त्म।"],"l":[
+   ["Yo ijlās 21 Dasambar nā shurū hoyo tho.","This session had started on 21 December.","यह सत्र 21 दिसंबर को शुरू हुआ था।"],
+   ["Is mā̃ satt baiṭhak hoī̃.","It had seven sittings.","इसमें सात बैठकें हुईं।"],
+   ["Lok Sabhā mā̃ aṭh bil āyā te satt manzūr hoyā.","Eight bills came to the Lok Sabha and seven were passed.","लोक सभा में आठ बिल आए और सात मंज़ूर हुए।"],
+   ["Yā gal spīkar Om Birlā ne kahī.","Speaker Om Birla said this.","यह बात स्पीकर ओम बिरला ने कही।"],
+   ["Rājya Sabhā mā̃ aṭh bil manzūr hoyā.","Eight bills were passed in the Rajya Sabha.","राज्य सभा में आठ बिल मंज़ूर हुए।"]]},
+  {"h":["56 hazār gharā̃ kī chhat uppar solar painal.","Solar panels on the roofs of 56 thousand homes.","56 हज़ार घरों की छत पर सोलर पैनल।"],"l":[
+   ["Yo Jammu Kashmīr mā̃ muft bijlī kī skīm nāl hoyo.","This happened in Jammu and Kashmir through the free electricity scheme.","यह जम्मू कश्मीर में मुफ़्त बिजली की योजना से हुआ।"],
+   ["Markaz ne is wāste 391 karoṛ rupayā dittā.","The Centre gave 391 crore rupees for this.","केंद्र ने इसके लिए 391 करोड़ रुपये दिए।"],
+   ["Sarhad kī 115 chaukiyā̃ uppar bī solar lā rahyā haĩ.","They are also putting solar power at 115 border posts.","सरहद की 115 चौकियों पर भी सोलर लगा रहे हैं।"],
+   ["Yā gal wazīr Shrīpad Nāik ne Rājya Sabhā mā̃ dassī.","Minister Shripad Naik told this in the Rajya Sabha.","यह बात मंत्री श्रीपद नाइक ने राज्य सभा में बताई।"]]},
+  {"h":["Jammu Kashmīr mā̃ koṛh kā marīz wadhyā.","Leprosy patients have increased in Jammu and Kashmir.","जम्मू कश्मीर में कोढ़ के मरीज़ बढ़े।"],"l":[
+   ["Do sāl mā̃ nawā̃ marīz 64 tẽ 104 ho gyā.","In two years new patients went from 64 to 104.","दो साल में नए मरीज़ 64 से 104 हो गए।"],
+   ["Bākī mulk mā̃ marīz ghaṭ hoyā.","In the rest of the country patients became fewer.","बाक़ी देश में मरीज़ कम हुए।"],
+   ["Do sāl mā̃ kisī bachā nā yā bīmārī ni hoī.","In two years no child got this illness.","दो साल में किसी बच्चे को यह बीमारी नहीं हुई।"],
+   ["Yā gal sehat kī wizārat ne Rājya Sabhā mā̃ dassī.","The health ministry told this in the Rajya Sabha.","यह बात स्वास्थ्य मंत्रालय ने राज्य सभा में बताई।"]]},
+  {"h":["Nawā̃ sāl wāste ṭrefik pulis kī salāh.","Traffic police advice for the New Year.","नए साल के लिए ट्रैफ़िक पुलिस की सलाह।"],"l":[
+   ["Nasho kar ke gaḍḍī na chalāo.","Do not drive after drinking or taking drugs.","नशा करके गाड़ी मत चलाओ।"],
+   ["Much tez na chalo te sāikal kā kartab na karo.","Do not go too fast and do not do bike stunts.","बहुत तेज़ मत चलो और बाइक के करतब मत करो।"],
+   ["Manaʼ jāgā mā̃ gaḍḍī khaṛī na karo.","Do not park in a forbidden place.","मना की हुई जगह गाड़ी खड़ी मत करो।"],
+   ["Dhund mā̃ gaḍḍī haulī chalāo.","Drive slowly in fog.","धुंध में गाड़ी धीरे चलाओ।"],
+   ["Pulis ne kahyo je mhāro sāth dyo.","The police said, cooperate with us.","पुलिस ने कहा कि हमारा साथ दो।"]]},
+  {"h":["Kishtwāṛ mā̃ nashā ke khilāf har mahīno ek din.","One day every month against drugs in Kishtwar.","किश्तवाड़ में नशे के ख़िलाफ़ हर महीने एक दिन।"],"l":[
+   ["Har mahīnā kī 10 tārīkh nā yo din manāyo jāe go.","This day will be marked on the 10th of every month.","हर महीने की 10 तारीख़ को यह दिन मनाया जाएगा।"],
+   ["Zilā kā afsar Pankaj Kumār Sharmā kī mīṭing mā̃ yo faislo hoyo.","This was decided in a meeting of district officer Pankaj Kumar Sharma.","यह फ़ैसला ज़िला अफ़सर पंकज कुमार शर्मा की मीटिंग में हुआ।"],
+   ["Nashā kā ādī lokā̃ kī maddat te ilāj howe go.","People addicted to drugs will get help and treatment.","नशे के आदी लोगों की मदद और इलाज होगा।"],
+   ["Sakūlā̃ nā nashā tẽ pāk rakhẽ gā.","They will keep schools free of drugs.","स्कूलों को नशे से पाक रखेंगे।"]]},
+  {"h":["Suchetgaṛh mā̃ sarhad ko melo.","A border fair at Suchetgarh.","सुचेतगढ़ में सरहद का मेला।"],"l":[
+   ["Jammu kā zilā afsar ne taiyārī ko jāizo liyo.","The Jammu district officer reviewed the preparations.","जम्मू के ज़िला अफ़सर ने तैयारी का जायज़ा लिया।"],
+   ["Is melā mā̃ ilākā ko khāṇo te saqāfat dassẽ gā.","This fair will show the area's food and culture.","इस मेले में इलाक़े का खाना और संस्कृति दिखाएँगे।"],
+   ["Is nāl kisānā̃ te kārīgarā̃ nā fāido howe go.","Farmers and craftsmen will gain from it.","इससे किसानों और कारीगरों को फ़ायदा होगा।"],
+   ["Us ne kahyo je Jammu shahr mā̃ gaḍḍiyā̃ ko jām na lage.","He said there must be no traffic jam in Jammu city.","उन्होंने कहा कि जम्मू शहर में गाड़ियों का जाम न लगे।"]]},
+  {"h":["Jāwed Rānā ne ustādā̃ nā izzat dittī.","Javed Rana honoured teachers.","जावेद राणा ने उस्तादों को इज़्ज़त दी।"],"l":[
+   ["Yā taqrīb Jammu kā Gāndhī Nagar kālaj mā̃ thī.","The event was at the Gandhi Nagar college in Jammu.","यह समारोह जम्मू के गांधी नगर कॉलेज में था।"],
+   ["Wo qabāilī umūr ko wazīr hai.","He is the Tribal Affairs Minister.","वे जनजातीय मामलों के मंत्री हैं।"],
+   ["Us ne kahyo je ustād kaum nā baṇāẽ.","He said teachers build the nation.","उन्होंने कहा कि उस्ताद क़ौम को बनाते हैं।"],
+   ["Us ne kahyo je geḍriyā̃ te qabāilī bachā̃ nā changī taʼlīm mile.","He said girls and tribal children must get good education.","उन्होंने कहा कि लड़कियों और क़बायली बच्चों को अच्छी तालीम मिले।"]]},
+  {"h":["Mubārak Manḍī mā̃ wirsā kī sair.","A heritage walk at Mubarak Mandi.","मुबारक मंडी में विरासत की सैर।"],"l":[
+   ["Vaishno Devī Yūnīwarsiṭī kā tālib-e-ilm ut āyā.","Students of Vaishno Devi University came there.","वैष्णो देवी यूनिवर्सिटी के छात्र वहाँ आए।"],
+   ["Unhā̃ ne purāṇī imāratā̃ kī tārīkh sikhī.","They learned the history of the old buildings.","उन्होंने पुरानी इमारतों का इतिहास सीखा।"],
+   ["Unhā̃ nā wirsā nā bachāṇ ko kānūn bī dassyo.","They were also told the law on protecting heritage.","उन्हें विरासत बचाने का क़ानून भी बताया।"],
+   ["Yā Jammu kī purāṇī te mashhūr jāgā hai.","This is an old and famous place in Jammu.","यह जम्मू की पुरानी और मशहूर जगह है।"]]},
+  {"h":["Umar Abdullāh nā brigeḍiyar milyo.","A brigadier met Omar Abdullah.","उमर अब्दुल्ला से एक ब्रिगेडियर मिले।"],"l":[
+   ["Yā mulāqāt Srīnagar mā̃ hoī.","This meeting was in Srinagar.","यह मुलाक़ात श्रीनगर में हुई।"],
+   ["Brigeḍiyar ko tabādlo ho gyo hai.","The brigadier has been transferred.","ब्रिगेडियर का तबादला हो गया है।"],
+   ["Baṛā wazīr ne us kā kam kī taʼrīf kī te duā dittī.","The Chief Minister praised his work and wished him well.","मुख्यमंत्री ने उनके काम की तारीफ़ की और दुआ दी।"]]}
+ ]};

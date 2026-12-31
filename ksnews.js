@@ -3,81 +3,62 @@
 // src = newspapers the facts come from, stories = [{h:[Kashmiri, English, Hindi], l:[[Kashmiri, English, Hindi], ...]}]. The new words go in ksnewswords.js
 const M='https://newsonair.gov.in/wp-content/uploads/2026/12/';
 export const NEWS={
- d:'2026-12-30',
- mp3:[['Midday news',M+'midday-kashmiri-news.mp3'],['Morning news',M+'MORNING-KASHMIRI-1.mp3'],['Yesterday evening',M+'ksir-1930.mp3']],
- yt:'KkvrbtFLSLY',
- src:[['Greater Kashmir','https://www.greaterkashmir.com/kashmir/'],['Kashmir Life','https://kashmirlife.net/'],['WebIndia123','https://www.webindia123.com/']],
+ d:'2026-12-31',
+ mp3:[['Yesterday evening',M+'sri-kas-sy1930.mp3'],['Midday news',M+'midday-kashmiri-news.mp3'],['Morning news',M+'MORNING-KASHMIRI-1.mp3']],
+ yt:'JmQ_RlCHrZ8',
+ src:[['Greater Kashmir','https://www.greaterkashmir.com/kashmir/']],
  stories:[
-  {h:['Kạshīri manz chhe sakh tụr.','It is bitterly cold in Kashmir.','कश्मीर में कड़ी सर्दी है।'],l:[
-   ['Srīnagras manz ōs darjụ harārat manfī 8.3 ḍigrī.','In Srinagar the temperature was minus 8.3 degrees.','श्रीनगर में तापमान शून्य से 8.3 डिग्री नीचे था।'],
-   ['Pahalgāmas tụ Gulmargas manz ōs yi manfī 13 ḍigrī.','In Pahalgam and Gulmarg it was minus 13 degrees.','पहलगाम और गुलमर्ग में यह शून्य से 13 डिग्री नीचे था।'],
-   ['Pahalgāmas manz ōs yi akh dọh brōnh manfī 4.4.','One day earlier it was minus 4.4 in Pahalgam.','एक दिन पहले पहलगाम में यह शून्य से 4.4 नीचे था।'],
-   ['Yi ōs vandụk sārivụy khọtụ sakh subuh.','It was the hardest morning of this winter.','यह इस सर्दी की सबसे कड़ी सुबह थी।'],
-   ['Nalkan manz ti gav āb yakh.','The water froze even in the taps.','नलों में भी पानी जम गया।']]},
-  {h:['Ḍalas peṭh mụ pạkiv, yakh chhu kamzōr.','Do not walk on Dal Lake, the ice is weak.','डल झील पर मत चलिए, बर्फ़ कमज़ोर है।'],l:[
-   ['Tụri sụ̄tʸ chhu Ḍalas tụ Nagīnas manz kuni kuni jāyi āb yakh gōmut.','In the cold, the water of Dal and Nigeen has frozen in some places.','ठंड से डल और नगीन में कहीं कहीं पानी जम गया है।'],
-   ['Mahkamụ chhu vanān zi yakhas peṭh pakun chhu khatarnākh.','The lake department says that walking on the ice is dangerous.','झील का विभाग कहता है कि बर्फ़ पर चलना ख़तरनाक है।'],
-   ['Tasvīri khạ̄trụ ti mụ gạtshiv yakhas peṭh.','Do not go on the ice even for a photo.','फ़ोटो के लिए भी बर्फ़ पर मत जाइए।'],
-   ['Yakhas peṭh mụ tạ̄viv kani.','Do not throw stones on the ice.','बर्फ़ पर पत्थर मत फेंकिए।'],
-   ['Shurʸ thạ̄viv Ḍalas nish dūr.','Keep children away from the lake.','बच्चों को झील से दूर रखिए।'],
-   ['Shikārụ vālʸan ti pazi hōshyār rōzun.','The shikara men should also stay careful.','शिकारे वालों को भी होशियार रहना चाहिए।']]},
-  {h:['3 janvarī peyi rūd tụ shīn.','Rain and snow will fall on 3 January.','3 जनवरी को बारिश और बर्फ़ होगी।'],l:[
-   ['Mūsmuk mahkamụ chhu vanān zi vāryāhan jāyan peyi rūd yā shīn.','The weather department says that rain or snow will fall in many places.','मौसम विभाग कहता है कि बहुत जगह बारिश या बर्फ़ होगी।'],
-   ['Vāryāhan alāqan manz heki 3 pẹṭhụ 8 inch tām shīn pyath.','In many areas 3 to 8 inches of snow may fall.','बहुत इलाक़ों में 3 से 8 इंच तक बर्फ़ गिर सकती है।'],
-   ['Kẽtsan pahāḍan peṭh peyi zyādụ shīn.','On some mountains more snow will fall.','कुछ पहाड़ों पर ज़्यादा बर्फ़ गिरेगी।'],
-   ['Tami brōnh rōzi mūsam khọshk, magar tụr rōzi sakh.','Before that the weather will stay dry, but the cold will be hard.','उससे पहले मौसम सूखा रहेगा, पर ठंड कड़ी रहेगी।'],
-   ['Pahāḍan peṭh chhu shīn vasnuk khatrụ.','On the mountains there is a danger of snow slides.','पहाड़ों पर बर्फ़ खिसकने का ख़तरा है।'],
-   ['Safras peṭh nēranụ brōnh prịtshiv vati hund hāl.','Before you set off on a journey, ask about the state of the road.','सफ़र पर निकलने से पहले रास्ते का हाल पूछिए।']]},
-  {h:['Gulmargas manz gạyi gonḍōlā beyi shurū.','The gondola has started again in Gulmarg.','गुलमर्ग में गोंडोला फिर शुरू हो गया।'],l:[
-   ['25 disambar āyi yi shīnụ sụ̄tʸ band karnụ.','It was closed on 25 December because of the snow.','25 दिसंबर को इसे बर्फ़ की वजह से बंद किया गया था।'],
-   ['Vọnʸ chhu goḍnyuk hisụ chalān.','Now the first part is running.','अब पहला हिस्सा चल रहा है।'],
-   ['Dọyum hisụ, yus thọd pahāḍas peṭh gatshān chhu, chhu az ti band.','The second part, which goes high up the mountain, is still closed.','दूसरा हिस्सा, जो ऊँचे पहाड़ पर जाता है, आज भी बंद है।'],
-   ['Helikōpṭar ti chhu beyi chalān.','The helicopter is flying again too.','हेलीकॉप्टर भी फिर से चल रहा है।']]},
-  {h:['Srīnagrụ pẹṭhụ nēran nụ rātas jahāz.','Planes will not leave Srinagar at night.','श्रीनगर से रात को जहाज़ नहीं उड़ेंगे।'],l:[
-   ['Hạvạ̄yī aḍas peṭh chhu vunʸ ti kuni kuni shīn.','There is still snow in places at the airport.','हवाई अड्डे पर अभी भी कहीं कहीं बर्फ़ है।'],
-   ['Shīnụ kinʸ chhe nụ jahāzụ vati hụnzụ batʸụ bōznụ yivān.','Because of the snow the lights of the runway cannot be seen.','बर्फ़ की वजह से रनवे की बत्तियाँ दिखाई नहीं देतीं।'],
-   ['Dọhas nēran jahāz, agar mūsam ṭhīkh āsi.','By day planes will leave if the weather is fine.','दिन में जहाज़ उड़ेंगे, अगर मौसम ठीक हो।'],
-   ['Az āyi pā̃tsh parvāzụ mansūkh karnụ.','Today five flights were cancelled.','आज पाँच उड़ानें रद्द की गईं।'],
-   ['Dilli khạ̄trụ āyi tre nạvi parvāzụ thāvnụ.','Three new flights were put on for Delhi.','दिल्ली के लिए तीन नई उड़ानें रखी गईं।'],
-   ['Garụ nēranụ brōnh prịtshiv kampaniyi.','Ask the airline before you leave home.','घर से निकलने से पहले कंपनी से पूछिए।']]},
-  {h:['Kupwārụ manz rūz nụ bijlī, bēmār vạ̄tʸ haspatāl.','There was no electricity in Kupwara, and sick people went to hospital.','कुपवाड़ा में बिजली नहीं रही, बीमार अस्पताल पहुँचे।'],l:[
-   ['Yiman shāhạch bēmạ̄rī chhe, tim chhi garas manz mashīnụ sụ̄tʸ shāh khārān.','People with a breathing illness breathe at home with a machine.','जिन्हें साँस की बीमारी है, वे घर में मशीन से साँस लेते हैं।'],
-   ['Bijlī varạ̄y chhe nụ mashīn chalān.','Without electricity the machine does not run.','बिजली के बिना मशीन नहीं चलती।'],
-   ['Pā̃tshan dọhan manz vạ̄tʸ 200 khọtụ zyādụ bēmār haspatāl.','In five days more than 200 patients reached hospital.','पाँच दिनों में 200 से ज़्यादा बीमार अस्पताल पहुँचे।'],
-   ['Ḍākṭaran von zi timan chhu āksījan dinụ yivān.','The doctors said that they are being given oxygen.','डॉक्टरों ने कहा कि उन्हें ऑक्सीजन दी जा रही है।'],
-   ['Handwārụk Tāriq Ahmad chhu vanān, myạ̄nʸ mạ̄j chhe treyan dọhan haspatālas manz.','Tariq Ahmad of Handwara says his mother has been in hospital for three days.','हंदवाड़ा के तारिक़ अहमद कहते हैं कि मेरी माँ तीन दिन से अस्पताल में है।'],
-   ['Pulīsan kạr timan madath.','The police helped them.','पुलिस ने उनकी मदद की।']]},
-  {h:['Mehbūbā Muftiyan mọng hausbōṭ vālʸan khạ̄trụ madath.','Mehbooba Mufti asked for help for the houseboat owners.','महबूबा मुफ़्ती ने हाउसबोट वालों के लिए मदद माँगी।'],l:[
-   ['Nāras manz dạdʸ kẽh hausbōṭ.','Some houseboats burned in a fire.','आग में कुछ हाउसबोट जल गए।'],
-   ['Vāryāh lūkh chhi sakh tụri manz rishtụdāran nish rōzān.','Many people are living with relatives in the hard cold.','बहुत लोग कड़ी ठंड में रिश्तेदारों के पास रह रहे हैं।'],
-   ['Tami von, sarkāras pazi timan mufth lakạr tụ ṭēnṭ dyun.','She said the government should give them free wood and tents.','उन्होंने कहा, सरकार को उन्हें मुफ़्त लकड़ी और टेंट देने चाहिए।'],
-   ['Timan pazi sahal qarzụ ti mēlun.','They should also get easy loans.','उन्हें आसान क़र्ज़ भी मिलना चाहिए।'],
-   ['Tim hekan khạ̄lī sarkạ̄rī makānan manz rūzith.','They could live in empty government buildings.','वे ख़ाली सरकारी मकानों में रह सकते हैं।'],
-   ['Yimav lūkav ạ̄s shīnas manz sayāhan panụnʸ jāy dịtsmụts.','These people had given tourists their own place in the snow.','इन लोगों ने बर्फ़ में सैलानियों को अपनी जगह दी थी।']]},
-  {h:['Bārāmulāhas myūl āb bachāvnụ khạ̄trụ inām.','Baramulla got an award for saving water.','बारामूला को पानी बचाने के लिए इनाम मिला।'],l:[
-   ['Yi qōmī inām dyut sadar Draupadī Murmuvan.','President Droupadi Murmu gave this national award.','यह राष्ट्रीय इनाम राष्ट्रपति द्रौपदी मुर्मू ने दिया।'],
-   ['Yi āv Dilli manz dinụ.','It was given in Delhi.','यह दिल्ली में दिया गया।'],
-   ['Pahạ̄ḍī alāqan manz āv Bārāmulāh treyimis nambaras peṭh.','Among the hill areas Baramulla came third.','पहाड़ी इलाक़ों में बारामूला तीसरे नंबर पर आया।'],
-   ['Jammu tụ Kạshīri manz myūl yi sirif Bārāmulāhas.','In Jammu and Kashmir only Baramulla got it.','जम्मू कश्मीर में यह सिर्फ़ बारामूला को मिला।'],
-   ['Ati chhi lūkh rūdụk āb jamah karān.','People there collect rain water.','वहाँ लोग बारिश का पानी जमा करते हैं।']]},
-  {h:['Vọnʸ chhi kam lọkụṭʸ shurʸ marān.','Fewer small children die now.','अब कम छोटे बच्चों की मौत होती है।'],l:[
-   ['Yi khabar chhe Jammu tụ Kạshīri hụnz.','This news is about Jammu and Kashmir.','यह ख़बर जम्मू कश्मीर की है।'],
-   ['2019 manz ạ̄sʸ prath sāsas manz 20 shurʸ marān.','In 2019, 20 children in every thousand died.','2019 में हर हज़ार में 20 बच्चों की मौत होती थी।'],
-   ['2024 manz gạyi yim kam tụ rūdʸ 14.','In 2024 this went down to 14.','2024 में ये घट कर 14 रह गए।'],
-   ['Pūrụ mulkas manz chhi yim 24.','In the whole country it is 24.','पूरे देश में ये 24 हैं।'],
-   ['Yi von sihatụchi vazīr Anupriyā Paṭēlan.','The health minister Anupriya Patel said this.','यह स्वास्थ्य राज्य मंत्री अनुप्रिया पटेल ने बताया।']]},
-  {h:['Treyan vạrʸan manz gạyi 40 lachh khọtụ zyādụ kēnsar ṭēsṭ.','More than 4 million cancer tests were done in three years.','तीन साल में 40 लाख से ज़्यादा कैंसर टेस्ट हुए।'],l:[
-   ['Yim ṭēsṭ gạyi Jammu tụ Kạshīri manz.','These tests were done in Jammu and Kashmir.','ये टेस्ट जम्मू कश्मीर में हुए।'],
-   ['Yim chhi 30 vạrʸ tụ tami khọtụ baḍʸan lūkan khạ̄trụ.','They are for people of 30 years and older.','ये 30 साल और उससे बड़े लोगों के लिए हैं।'],
-   ['Agar shakh āsi, bēmār chhu baḍis haspatālas sōznụ yivān.','If there is a doubt, the patient is sent to a big hospital.','अगर शक हो, तो बीमार को बड़े अस्पताल भेजा जाता है।'],
-   ['Yi von vazīr Pratāprāv Jādhavan.','The minister Prataprao Jadhav said this.','यह मंत्री प्रतापराव जाधव ने बताया।']]},
-  {h:['Trālụk prōn asamblī mimbar Ghulām Nabī Nāyik guzryōv.','Ghulam Nabi Naik, once the assembly member for Tral, has died.','त्राल के पुराने विधायक ग़ुलाम नबी नाइक का इंतक़ाल हो गया।'],l:[
-   ['Su ōs brōnh boḍ sarkạ̄rī afsar.','Before that he was a high government officer.','वे पहले बड़े सरकारी अफ़सर थे।'],
-   ['1987 manz zyūn tạmʸ Trālụ pẹṭhụ ilekshan.','In 1987 he won the election from Tral.','1987 में उन्होंने त्राल से चुनाव जीता।'],
-   ['Tasund gām chhu Dādsar.','His village is Dadsara.','उनका गाँव दादसर है।'],
-   ['Patụ ōs su Srīnagras manz rōzān.','Later he lived in Srinagar.','बाद में वे श्रीनगर में रहते थे।']]},
-  {h:['Pulīsan hẹts Kulgāmas manz akis garas talāshī.','The police searched a house in Kulgam.','पुलिस ने कुलगाम में एक घर की तलाशी ली।'],l:[
-   ['Yi garụ chhu Yārīpōrụ manz.','The house is in Yaripora.','यह घर यारीपोरा में है।'],
-   ['Afsar chhi vanān zi yi chhu 2023 hund kēs.','Officers say that this is a case of 2023.','अफ़सर कहते हैं कि यह 2023 का मामला है।'],
-   ['Zyādụ kẽh vonukh nụ vunʸ.','They have not said much more yet.','अभी उन्होंने ज़्यादा कुछ नहीं बताया।']]}
+  {h:['Sōnamargụ pẹṭhụ āyi sāsụ khọtụ zyādụ sayāh kaḍnụ.','More than a thousand tourists were brought out of Sonamarg.','सोनमर्ग से हज़ार से ज़्यादा सैलानी निकाले गए।'],l:[
+   ['Tim ạ̄sʸ shīnụ kinʸ hōṭalan manz band.','They were stuck in hotels because of the snow.','वे बर्फ़ की वजह से होटलों में बंद थे।'],
+   ['Yath kāmi lạgʸ pā̃tsh dọh.','This work took five days.','इस काम में पाँच दिन लगे।'],
+   ['Ati chhu 15 fuṭ khọtụ zyādụ shīn pyōmut.','More than 15 feet of snow has fallen there.','वहाँ 15 फ़ुट से ज़्यादा बर्फ़ गिरी है।'],
+   ['Pulīs, fauj tụ gāmukʸ lūkh ạ̄sʸ madath karān.','The police, the army and the village people were helping.','पुलिस, फ़ौज और गाँव के लोग मदद कर रहे थे।'],
+   ['Gāndarbal manz chhu timan garụm kamrụ, khyon chyon tụ ḍākṭar mēlān.','In Ganderbal they get warm rooms, food and drink, and a doctor.','गांदरबल में उन्हें गर्म कमरे, खाना पीना और डॉक्टर मिल रहे हैं।']]},
+  {h:['Kupwārụ manz phuṭ tụri hund prōn rikārḍ.','The old record for cold was broken in Kupwara.','कुपवाड़ा में ठंड का पुराना रिकॉर्ड टूटा।'],l:[
+   ['Ati ōs harārat manfī 9.8 ḍigrī.','The temperature there was minus 9.8 degrees.','वहाँ तापमान शून्य से 9.8 डिग्री नीचे था।'],
+   ['Prōn rikārḍ ōs 1986 hund, manfī 9.4.','The old record was from 1986, minus 9.4.','पुराना रिकॉर्ड 1986 का था, शून्य से 9.4 नीचे।'],
+   ['Srīnagras manz ōs yi manfī 8.3.','In Srinagar it was minus 8.3.','श्रीनगर में यह शून्य से 8.3 नीचे था।'],
+   ['Ḍal, Nagīn tụ Vulụr chhi kuni kuni jāyi yakh gạ̄mụtʸ.','Dal, Nigeen and Wular have frozen in some places.','डल, नगीन और वुलर कहीं कहीं जम गए हैं।'],
+   ['Kẽtsan jāyan chhunụ nalkan manz āb.','In some places there is no water in the taps.','कुछ जगह नलों में पानी नहीं है।']]},
+  {h:['Az tụ pagāh rōzi mūsam khọshk.','Today and tomorrow the weather will stay dry.','आज और कल मौसम सूखा रहेगा।'],l:[
+   ['Tụr rōzi vunʸ ti sakh.','The cold will still be hard.','ठंड अभी भी कड़ी रहेगी।'],
+   ['2 janvarī heki thạdʸan pahāḍan peṭh kam shīn pyath.','On 2 January a little snow may fall on high mountains.','2 जनवरी को ऊँचे पहाड़ों पर थोड़ी बर्फ़ गिर सकती है।'],
+   ['3 tụ 4 janvarī peyi vāryāhan jāyan rūd yā shīn.','On 3 and 4 January rain or snow will fall in many places.','3 और 4 जनवरी को बहुत जगह बारिश या बर्फ़ होगी।'],
+   ['Yi chhu mūsmuk mahkamụ vanān.','The weather department says this.','यह मौसम विभाग कहता है।']]},
+  {h:['Vati peṭh chhu yakh, vārụ vārụ pạkiv.','There is ice on the road, go slowly.','रास्ते पर बर्फ़ जमी है, धीरे धीरे चलिए।'],l:[
+   ['Srīnagras manz chhe gāḍi vārụ vārụ pakān.','In Srinagar vehicles are moving slowly.','श्रीनगर में गाड़ियाँ धीरे धीरे चल रही हैं।'],
+   ['Pulīs chhe vanān, zarūrath āsi teli nēriv.','The police say, go out only if you need to.','पुलिस कहती है, ज़रूरत हो तभी निकलिए।'],
+   ['Lūkh chhi saḍkan peṭh nūn trāvān, yuth nụ yakh rōzi.','People are putting salt on the roads so that no ice stays.','लोग सड़कों पर नमक डाल रहे हैं ताकि बर्फ़ न रहे।'],
+   ['Gāndarbal manz gav yakhụ kinʸ 500 kilō dọd zāyi.','In Ganderbal 500 kilos of milk was lost because of the ice.','गांदरबल में जमी बर्फ़ की वजह से 500 किलो दूध बर्बाद हुआ।'],
+   ['Jammu Srīnagar vath chhe yalụ, magar Mughal Road chhe band.','The Jammu Srinagar road is open, but the Mughal Road is closed.','जम्मू श्रीनगर रास्ता खुला है, पर मुग़ल रोड बंद है।']]},
+  {h:['Jahāzav sụ̄tʸ āyi 195 lūkh bachāvnụ.','195 people were saved with helicopters.','हेलीकॉप्टरों से 195 लोग बचाए गए।'],l:[
+   ['Yim ạ̄sʸ Kạshīri tụ Laddākhas manz shīnas manz phạsʸmụtʸ.','They were trapped in the snow in Kashmir and Ladakh.','ये कश्मीर और लद्दाख में बर्फ़ में फँसे थे।'],
+   ['Faujan vātnōv timan 580 kilō khyon ti.','The forces also took them 580 kilos of food.','फ़ौज ने उन तक 580 किलो खाना भी पहुँचाया।'],
+   ['Kẽh bēmār āyi Drāsas manz haspatāl vātnāvnụ.','Some patients were taken to hospital in Drass.','कुछ बीमार द्रास में अस्पताल पहुँचाए गए।'],
+   ['Afsar chhi vanān zi shīnụ sụ̄tʸ chhi 20 khọtụ zyādụ lūkh mūdʸmụtʸ.','Officers say that more than 20 people have died because of the snow.','अफ़सर कहते हैं कि बर्फ़ से 20 से ज़्यादा लोगों की मौत हुई है।']]},
+  {h:['Sōnamargas manz chhi zụ pahrụdār lāpatā.','Two security guards are missing in Sonamarg.','सोनमर्ग में दो पहरेदार लापता हैं।'],l:[
+   ['Akh chhu Kulgāmuk tụ byākh Anantnāguk.','One is from Kulgam and the other from Anantnag.','एक कुलगाम का है और दूसरा अनंतनाग का।'],
+   ['Tim ạ̄sʸ akis kampaniyi hạnzi jāyi peṭh kạ̄m karān.','They were working at the site of a company.','वे एक कंपनी की जगह पर काम करते थे।'],
+   ['Pulīs tụ fauj chhi timan tshānḍān.','The police and the army are searching for them.','पुलिस और फ़ौज उन्हें ढूँढ रही हैं।'],
+   ['Kharāb mūsmụ kinʸ chhe yi kạ̄m mushkil.','This work is difficult because of the bad weather.','ख़राब मौसम की वजह से यह काम मुश्किल है।']]},
+  {h:['5 janvarī tām rōzan kōching senṭar band.','Coaching centres will stay closed until 5 January.','5 जनवरी तक कोचिंग सेंटर बंद रहेंगे।'],l:[
+   ['Yi hukum chhu pūrụ Kạshīri khạ̄trụ.','This order is for the whole of Kashmir.','यह हुक्म पूरे कश्मीर के लिए है।'],
+   ['Vajah chhe sakh tụr tụ vati peṭh yakh.','The reason is the hard cold and the ice on the roads.','वजह कड़ी ठंड और रास्तों पर जमी बर्फ़ है।'],
+   ['Shuran hạndʸav mạ̄lʸ mājav ti ōs yi mọngmut.','The parents of the children had also asked for this.','बच्चों के माता पिता ने भी यह माँगा था।'],
+   ['Yus nụ māni, tas khạ̄trụ chhu sakh qōnūn.','For those who do not obey, there is a strict law.','जो नहीं मानेगा, उसके लिए सख़्त क़ानून है।']]},
+  {h:['Fārūq Abdullāhan kạr Kạshīri hạndʸan lūkan hụnz tạ̄rīf.','Farooq Abdullah praised the people of Kashmir.','फ़ारूक़ अब्दुल्ला ने कश्मीर के लोगों की तारीफ़ की।'],l:[
+   ['Tami von, lūkav thạ̄vʸ sayāhan khạ̄trụ panụnʸ garụ tụ mạshīdụ yalụ.','He said people opened their homes and mosques for tourists.','उन्होंने कहा, लोगों ने सैलानियों के लिए अपने घर और मस्जिदें खोल दीं।'],
+   ['Timav dyut sayāhan khyon ti.','They gave the tourists food too.','उन्होंने सैलानियों को खाना भी दिया।'],
+   ['Tami von zi yi chhu Kạshīri hund lōl.','He said that this is the love of Kashmir.','उन्होंने कहा कि यह कश्मीर का प्यार है।'],
+   ['Tami vanān, yūt shīn chhu 35 vạrʸan patụ pyōmut.','By his account, this much snow has fallen after 35 years.','उनके मुताबिक़ इतनी बर्फ़ 35 साल बाद गिरी है।']]},
+  {h:['Navis vạriyas khạ̄trụ chhe pulīs taiyār.','The police are ready for the New Year.','नए साल के लिए पुलिस तैयार है।'],l:[
+   ['Baḍʸ pulīs afsar Sujīt Kumāran kạr mīṭing.','The senior police officer Sujit Kumar held a meeting.','बड़े पुलिस अफ़सर सुजीत कुमार ने मीटिंग की।'],
+   ['Sayāhan hụnz hifāzath chhe sārivụy khọtụ brōnh.','The safety of tourists comes first of all.','सैलानियों की हिफ़ाज़त सबसे पहले है।'],
+   ['Hōṭalan manz pazi qōnūn mānun.','In hotels the law should be obeyed.','होटलों में क़ानून मानना चाहिए।'],
+   ['Agar mūsam kharāb gav, pulīs kari madath.','If the weather turns bad, the police will help.','अगर मौसम ख़राब हुआ, तो पुलिस मदद करेगी।']]},
+  {h:['Adālatan von, Pulvāmụk naujavān trạ̄viv yalụ.','The court said, set the young man of Pulwama free.','अदालत ने कहा, पुलवामा के नौजवान को छोड़ दीजिए।'],l:[
+   ['Shaukat Ahmad Ḍār ōs 20 rētan band.','Showkat Ahmad Dar was held for 20 months.','शौकत अहमद डार 20 महीने बंद थे।'],
+   ['Tasụndʸ mạ̄lʸ ōs adālatas manz mọngmut insāf.','His father had asked for justice in court.','उनके पिता ने अदालत में इंसाफ़ माँगा था।'],
+   ['Jajan von zi tas khạ̄trụ chhunụ kā̃h sāf vajah.','The judge said that there is no clear reason against him.','जज ने कहा कि उनके लिए कोई साफ़ वजह नहीं है।'],
+   ['Sarkạ̄rī vakīlan ōs vonmut zi yi chhu hifāzatụ khạ̄trụ.','The government lawyer had said it was for safety.','सरकारी वकील ने कहा था कि यह हिफ़ाज़त के लिए है।']]}
  ]};
