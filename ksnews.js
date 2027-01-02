@@ -1,68 +1,73 @@
 // The Kashmiri news that ships with the app. Replaced every morning.
 // d = date, mp3 = [label, address] of the real Kashmiri radio bulletins of Akashvani Srinagar, yt = newest DD Kashir bulletin,
 // src = newspapers the facts come from, stories = [{h:[Kashmiri, English, Hindi], l:[[Kashmiri, English, Hindi], ...]}]. The new words go in ksnewswords.js
-const M='https://newsonair.gov.in/wp-content/uploads/2026/12/';
+const M='https://newsonair.gov.in/wp-content/uploads/2027/01/';
 export const NEWS={
- d:'2027-01-01',
- mp3:[['Yesterday evening',M+'sri-kahsy-a1930.mp3'],['Midday news',M+'MIDDAY-KASHMIRI-1235.mp3'],['Morning news',M+'kash-920.mp3']],
- yt:'0-fejmJfSUY',
- src:[['Greater Kashmir','https://www.greaterkashmir.com/kashmir/'],['Kashmir Life','https://kashmirlife.net/']],
+ d:'2027-01-02',
+ mp3:[['Yesterday evening',M+'sri-kahs-ya1930.mp3'],['Midday news',M+'midday-kashmiri-new-1235.mp3'],['Morning news',M+'kash-920.mp3']],
+ yt:'pg3ndOo_SE8',
+ src:[['Greater Kashmir','https://www.greaterkashmir.com/kashmir/'],['Kashmir Life','https://kashmirlife.net/'],['Akashvani Jammu','https://www.newsonair.gov.in/bulletins-city/jammu/']],
  "stories":[
-  {"h":["Gurez manz pyav gāmas peṭh shīn, 31 lūkh mūdʸ.", "In Gurez snow fell on a village and 31 people died.", "गुरेज़ में एक गाँव पर बर्फ़ गिरी, 31 लोगों की मौत।"],"l":[
-   ["Yi gām chhu Tulēl manz.", "This village is in Tulail.", "यह गाँव तुलैल में है।"],
-   ["Shīnụ sụ̄tʸ gạyi kẽh garụ band.", "Some houses were buried by the snow.", "बर्फ़ से कुछ घर दब गए।"],
-   ["25 lūkh chhi vunʸ ti lāpatā.", "25 people are still missing.", "25 लोग अभी भी लापता हैं।"],
-   ["Suhail nāvuk akh shur drāv zindụ.", "A child named Suhail came out alive.", "सुहैल नाम का एक बच्चा ज़िंदा निकला।"],
-   ["Pulīs, fauj tụ lūkh chhi timan tshānḍān.", "Police, army and people are searching for them.", "पुलिस, फ़ौज और लोग उन्हें ढूँढ रहे हैं।"]]},
-  {"h":["Kẽtsan dọhan pyav nụ patāh.", "For some days nobody knew.", "कुछ दिन तक किसी को पता नहीं चला।"],"l":[
-   ["Gāmas manz ōs nụ fōn chalān tụ vath ạ̄s band.", "The phone was not working in the village and the road was closed.", "गाँव में फ़ोन नहीं चल रहा था और रास्ता बंद था।"],
-   ["Abdul Qayūm drāv paidal tụ kọrun afsaran fōn.", "Abdul Qayoom set out on foot and phoned the officers.", "अब्दुल क़य्यूम पैदल निकले और अफ़सरों को फ़ोन किया।"],
-   ["Su chhu nakhụ akis gāmas manz rōzān.", "He lives in a village nearby.", "वे पास के एक गाँव में रहते हैं।"],
-   ["Tami von zi ati chhu 15 fuṭ shīn.", "He said there are 15 feet of snow there.", "उन्होंने कहा कि वहाँ 15 फ़ुट बर्फ़ है।"]]},
-  {"h":["Pulīs vạ̄tʸ gāmas manz paidal.", "The police reached the village on foot.", "पुलिस गाँव में पैदल पहुँची।"],"l":[
-   ["Syaṭhāh shīn tụ kharāb vath ạ̄s.", "There was a lot of snow and the road was bad.", "बहुत बर्फ़ थी और रास्ता ख़राब था।"],
-   ["Tim chhi zakhmiyan madath karān.", "They are helping the injured.", "वे घायलों की मदद कर रहे हैं।"],
-   ["Gāmukʸ lūkh ti chhi timan sụ̄tʸ kạ̄m karān.", "The village people are also working with them.", "गाँव के लोग भी उनके साथ काम कर रहे हैं।"]]},
-  {"h":["Gurez pẹṭhụ āyi 76 kunbụ mahfūz jāyan vātnāvnụ.", "76 families of Gurez were taken to safe places.", "गुरेज़ के 76 परिवार सुरक्षित जगह पहुँचाए गए।"],"l":[
-   ["Yim ạ̄sʸ khatarnākh jāyan peṭh rōzān.", "They were living in dangerous places.", "ये ख़तरनाक जगहों पर रहते थे।"],
-   ["41 kunbụ chhi Dāvar pẹṭhụ.", "41 families are from Dawar.", "41 परिवार दावर से हैं।"],
-   ["Pulīs gạyi prath garas tām.", "The police went to every house.", "पुलिस हर घर तक गई।"],
-   ["Timav lyūkh bēmāran hund nāv tụ fōn nambar.", "They wrote down the names and phone numbers of the sick.", "उन्होंने बीमारों के नाम और फ़ोन नंबर लिखे।"]]},
-  {"h":["Gurezikʸ lūkh drāyi Srīnagras manz vati peṭh.", "People of Gurez came out on the road in Srinagar.", "गुरेज़ के लोग श्रीनगर में सड़क पर निकले।"],"l":[
-   ["Timav von, jaldī bachạ̄viv sạ̄nʸ lūkh.", "They said, save our people quickly.", "उन्होंने कहा, हमारे लोगों को जल्दी बचाइए।"],
-   ["Timav mọng helikōpṭar tụ khyon chyon.", "They asked for helicopters, food and drink.", "उन्होंने हेलीकॉप्टर और खाना पीना माँगा।"],
-   ["Kẽtsan gāman hụnz vath chhe vunʸ ti band.", "The road to some villages is still closed.", "कुछ गाँवों का रास्ता अभी भी बंद है।"],
-   ["Timan chhe panunʸan hụnz fikir.", "They are worried for their own people.", "उन्हें अपनों की फ़िक्र है।"]]},
-  {"h":["Bārāmulāhas manz chhu shīn vasnuk boḍ khatrụ.", "In Baramulla there is a great danger of snow slides.", "बारामूला में बर्फ़ खिसकने का बड़ा ख़तरा है।"],"l":[
-   ["2200 mīṭar khọtụ thạdʸan jāyan mụ gạtshiv.", "Do not go to places higher than 2,200 metres.", "2200 मीटर से ऊँची जगहों पर मत जाइए।"],
-   ["Yi hukum chhu 2 janvarī shāman 5 baji tām.", "This order is until 5 in the evening on 2 January.", "यह हुक्म 2 जनवरी शाम 5 बजे तक है।"],
-   ["Pahāḍas nish rōzan vạ̄lʸ pazan mahfūz jāyi gatshụnʸ.", "Those who live near the mountain should go to a safe place.", "पहाड़ के पास रहने वालों को सुरक्षित जगह जाना चाहिए।"],
-   ["Shīnas peṭh gindun chhu ati band.", "Playing sports on the snow is stopped there.", "वहाँ बर्फ़ पर खेलना बंद है।"]]},
-  {"h":["Srīnagruk boḍ haspatāl chhu taiyār.", "The big hospital of Srinagar is ready.", "श्रीनगर का बड़ा अस्पताल तैयार है।"],"l":[
-   ["SKIMS haspatālan banāvi tre ṭīmụ.", "The SKIMS hospital made three teams.", "स्किम्स अस्पताल ने तीन टीमें बनाईं।"],
-   ["Yim karan Gurezikʸan zakhmiyan hund ilāj.", "They will treat the injured of Gurez.", "ये गुरेज़ के घायलों का इलाज करेंगी।"],
-   ["Helikōpṭar hekan haspatālas nish vạsith.", "Helicopters can land near the hospital.", "हेलीकॉप्टर अस्पताल के पास उतर सकते हैं।"],
-   ["Ḍākṭaran chhu vanụ āmut, taiyār rōziv.", "The doctors have been told, stay ready.", "डॉक्टरों से कहा गया है, तैयार रहिए।"]]},
-  {"h":["Gulmargas manz rūd nụ navyuk jashnụ.", "There was no New Year celebration in Gulmarg.", "गुलमर्ग में नए साल का जश्न नहीं हुआ।"],"l":[
-   ["Vajah chhe Gurezuk gam.", "The reason is the sorrow of Gurez.", "वजह गुरेज़ का ग़म है।"],
-   ["Yi von asamblī mimbar Fārūq Ahmad Shāhan.", "The assembly member Farooq Ahmad Shah said this.", "यह विधायक फ़ारूक़ अहमद शाह ने बताया।"],
-   ["Az rōzan shīnas peṭh gindnukʸ muqābalụ.", "Today there will be contests of sports on the snow.", "आज बर्फ़ के खेलों के मुक़ाबले होंगे।"]]},
-  {"h":["Baḍʸ faujī afsar āv Kạshīri.", "A senior army officer came to Kashmir.", "बड़े फ़ौजी अफ़सर कश्मीर आए।"],"l":[
-   ["Pratīk Sharmāhan vuchh madathụch kạ̄m.", "Pratik Sharma looked at the relief work.", "प्रतीक शर्मा ने मदद का काम देखा।"],
-   ["Su gav Kupwārụ ti.", "He went to Kupwara too.", "वे कुपवाड़ा भी गए।"],
-   ["Tami von faujas, lūkan kạriv pūrụ madath.", "He told the army, give people full help.", "उन्होंने फ़ौज से कहा, लोगों की पूरी मदद कीजिए।"]]},
-  {"h":["Sōnamargas manz rūz sārivụy khọtụ zyādụ tụr.", "Sonamarg stayed the coldest.", "सोनमर्ग में सबसे ज़्यादा ठंड रही।"],"l":[
-   ["Ati ōs harārat manfī 13 ḍigrī.", "The temperature there was minus 13 degrees.", "वहाँ तापमान शून्य से 13 डिग्री नीचे था।"],
-   ["Srīnagras manz ōs yi manfī 4.", "In Srinagar it was minus 4.", "श्रीनगर में यह शून्य से 4 नीचे था।"],
-   ["Gulmargas manz ōs manfī 9.9.", "In Gulmarg it was minus 9.9.", "गुलमर्ग में शून्य से 9.9 नीचे था।"],
-   ["Yi chhu Chillay Kalān, tsatjih dọh sakh tụr.", "This is Chillai Kalan, forty days of hard cold.", "यह चिल्लाई कलाँ है, चालीस दिन की कड़ी ठंड।"]]},
-  {"h":["Gạ̄ḍʸan hund ṭēks diyiv treyan dọhan manz.", "Pay the vehicle tax within three days.", "गाड़ियों का टैक्स तीन दिन में दीजिए।"],"l":[
-   ["Yi hukum kor 30 disambar gạ̄ḍʸan hụndi daftaran.", "The vehicle office gave this order on 30 December.", "यह हुक्म 30 दिसंबर को गाड़ियों के दफ़्तर ने दिया।"],
-   ["Prạ̄nʸ jurmānụ ti chhu dyun.", "Old fines must be paid too.", "पुराने जुर्माने भी देने हैं।"],
-   ["Yus nụ diyi, tasụnz gạ̄ḍʸ heki band gạtshith.", "The vehicle of anyone who does not pay can be stopped.", "जो नहीं देगा, उसकी गाड़ी बंद हो सकती है।"]]},
-  {"h":["Dakhnụ Kạshīri manz chhe zaraī zamīn kam gatshān.", "In south Kashmir the farm land is getting less.", "दक्षिण कश्मीर में खेती की ज़मीन कम हो रही है।"],"l":[
-   ["Vọnʸ chhi lūkh zyādụ tsụ̄ṭhʸ bāg lāgān.", "Now people plant more apple orchards.", "अब लोग ज़्यादा सेब के बाग़ लगाते हैं।"],
-   ["Bāgan manz chhu zyādụ fạ̄yidụ.", "There is more profit in orchards.", "बाग़ों में ज़्यादा फ़ायदा है।"],
-   ["Garụ tụ saḍkụ ti chhi zyādụ gạ̄mụtsụ.", "Houses and roads have also increased.", "घर और सड़कें भी ज़्यादा हो गई हैं।"],
-   ["Yi chhu Kạshīr Yūnivarsiṭī hund akh tahqīq vanān.", "A study of Kashmir University says this.", "कश्मीर यूनिवर्सिटी की एक खोज यह बताती है।"]]}
+  {"h":["Gurez manz mūdʸ 72 lūkh.", "72 people have died in Gurez.", "गुरेज़ में 72 लोगों की मौत।"],"l":[
+   ["10 lūkh chhi vunʸ ti lāpatā.", "10 people are still missing.", "10 लोग अभी भी लापता हैं।"],
+   ["Sārivụy khọtụ zyādụ lūkh mūdʸ Shēkh gāmas manz.", "The most people died in Sheikh village.", "सबसे ज़्यादा लोग शेख़ गाँव में मरे।"],
+   ["Jumma dọh āyi 120 lūkh mahfūz jāyan vātnāvnụ.", "On Friday 120 people were taken to safe places.", "शुक्रवार को 120 लोग सुरक्षित जगह पहुँचाए गए।"],
+   ["Shāman gav talāsh band, magar yi kạ̄m rōzi jạ̄rī.", "In the evening the search stopped, but this work will go on.", "शाम को तलाश रुकी, मगर यह काम जारी रहेगा।"]]},
+  {"h":["Gurezas manz pyav beyis gāmas peṭh shīn.", "In Gurez snow fell on another village.", "गुरेज़ में एक और गाँव पर बर्फ़ गिरी।"],"l":[
+   ["Yi gām chhu Abdulahan.", "This village is Abdulahan.", "यह गाँव अब्दुलहन है।"],
+   ["Ati mūdʸ 13 lūkh.", "13 people died there.", "वहाँ 13 लोगों की मौत हुई।"],
+   ["Akh zanānụ chhe vunʸ ti lāpatā.", "One woman is still missing.", "एक औरत अभी भी लापता है।"],
+   ["Yetʸ chhi 500 lūkh rōzān.", "About 500 people live here.", "यहाँ क़रीब 500 लोग रहते हैं।"]]},
+  {"h":["Tulēlas manz gạyi fōn beyi chālū.", "Phones are working again in Tulail.", "तुलैल में फ़ोन फिर चालू हुए।"],"l":[
+   ["Fōn ạ̄sʸ 71 ganṭụ band.", "The phones were off for 71 hours.", "फ़ोन 71 घंटे बंद थे।"],
+   ["Vọnʸ hekan kẽh lūkh garụ kath kạrith.", "Now some people can talk to their homes.", "अब कुछ लोग घर बात कर सकते हैं।"],
+   ["Kẽtsan gāman hụnz vath chhe vunʸ ti band.", "The road to some villages is still closed.", "कुछ गाँवों का रास्ता अभी भी बंद है।"]]},
+  {"h":["Helikōpṭar chhi lūkan madath karān.", "Helicopters are helping people.", "हेलीकॉप्टर लोगों की मदद कर रहे हैं।"],"l":[
+   ["Tim chhi ṭīmụ gāman manz vātnāvān.", "They are taking teams to the villages.", "वे टीमों को गाँवों में पहुँचा रहे हैं।"],
+   ["Fauj chhe zakhmiyan davā divān.", "The army is giving medicine to the injured.", "फ़ौज घायलों को दवा दे रही है।"],
+   ["Syaṭhāh shīn chhu, tạmʸ sụ̄tʸ chhe kạ̄m mushkil.", "There is a lot of snow, so the work is hard.", "बहुत बर्फ़ है, इसलिए काम मुश्किल है।"]]},
+  {"h":["Gurezikʸ 79 lūkh chhi Srīnagras manz.", "79 people of Gurez are in Srinagar.", "गुरेज़ के 79 लोग श्रीनगर में हैं।"],"l":[
+   ["Tim chhi Hajj Hāvsas manz rōzān.", "They are staying in Hajj House.", "वे हज हाउस में रह रहे हैं।"],
+   ["Tre vazīr gạyi timan samkhani.", "Three ministers went to meet them.", "तीन मंत्री उनसे मिलने गए।"],
+   ["Timav von, yiman gatshi garụm kamrụ, khyon tụ davā mēlun.", "They said these people should get warm rooms, food and medicine.", "उन्होंने कहा, इन्हें गर्म कमरे, खाना और दवा मिलनी चाहिए।"],
+   ["Akh ṭīm rōzi dọh rāt timan sụ̄tʸ.", "One team will stay with them day and night.", "एक टीम दिन रात उनके साथ रहेगी।"]]},
+  {"h":["Gāndarbalas manz chhu shīn vasnuk khatrụ.", "In Ganderbal there is danger of snow slides.", "गांदरबल में बर्फ़ खिसकने का ख़तरा है।"],"l":[
+   ["Gagangīr tụ Nārānāgukʸ lūkh gatshan mahfūz jāyi.", "People of Gagangir and Naranag should go to a safe place.", "गगनगीर और नारानाग के लोग सुरक्षित जगह जाएँ।"],
+   ["Yi hukum kor Kanganụkʸ afsaran.", "The officer of Kangan gave this order.", "यह हुक्म कंगन के अफ़सर ने दिया।"],
+   ["Gunḍ sakūlas tụ Kangan kālējas manz hekan lūkh rūzith.", "People can stay in the Gund school and the Kangan college.", "लोग गुंड स्कूल और कंगन कॉलेज में रह सकते हैं।"],
+   ["Pulīs kari lūkan madath.", "The police will help people.", "पुलिस लोगों की मदद करेगी।"]]},
+  {"h":["3 tụ 4 janvarī heki beyi shīn pyath.", "On 3 and 4 January snow can fall again.", "3 और 4 जनवरी को फिर बर्फ़ गिर सकती है।"],"l":[
+   ["Yi von mūsam mahkaman.", "The weather department said this.", "यह मौसम विभाग ने कहा।"],
+   ["Mūsam heki 8 janvarī tām kharāb rūzith.", "The weather can stay bad until 8 January.", "मौसम 8 जनवरी तक ख़राब रह सकता है।"],
+   ["Zarūrath nụ āsi, safar mụ kạriv.", "If there is no need, do not travel.", "ज़रूरत न हो तो सफ़र मत कीजिए।"],
+   ["Nērnụ brōnh pritshiv vati hund hāl.", "Before setting out, ask about the road.", "निकलने से पहले रास्ते का हाल पूछिए।"]]},
+  {"h":["Gāmụkis bachāvas peṭh kari sarkār jā̃ch.", "The government will look into the protection of the village.", "गाँव के बचाव पर सरकार जाँच करेगी।"],"l":[
+   ["Sarkāran dyut jā̃chuk hukum.", "The government ordered an inquiry.", "सरकार ने जाँच का हुक्म दिया।"],
+   ["Lūkh chhi vanān zi shīnụ nish bachāvụch kạ̄m gạyi nụ shurū.", "People say that the work to protect them from snow never started.", "लोग कहते हैं कि बर्फ़ से बचाव का काम शुरू नहीं हुआ।"],
+   ["Jangalātukʸ akh boḍ afsar āv panni jāyi pẹṭhụ haṭāvnụ.", "A senior forest officer was removed from his post.", "जंगल विभाग के एक बड़े अफ़सर को पद से हटाया गया।"],
+   ["Sathan dọhan manz gatshi javāb yun.", "The answer must come in seven days.", "सात दिन में जवाब आना चाहिए।"]]},
+  {"h":["Yūnivarsiṭī hụndʸ mulạ̄zim din akụ dọhụch tankhāh.", "University staff will give one day's pay.", "यूनिवर्सिटी के कर्मचारी एक दिन की तनख़्वाह देंगे।"],"l":[
+   ["Yi pōnsụ gatshi Gurezikʸan kunban.", "This money will go to the families of Gurez.", "यह पैसा गुरेज़ के परिवारों को जाएगा।"],
+   ["Yi chhe zarạ̄yatụch yūnivarsiṭī, SKUAST.", "This is the farming university, SKUAST.", "यह खेती की यूनिवर्सिटी, स्कास्ट है।"],
+   ["Timav kọr mūdʸmụtʸan khạ̄trụ duā.", "They prayed for the dead.", "उन्होंने मरने वालों के लिए दुआ की।"]]},
+  {"h":["Ḍal bachāvnuk mansūbụ.", "A plan to save Dal Lake.", "डल झील को बचाने की योजना।"],"l":[
+   ["Sarkāran von adālatas manz zi mansūbụ chhu banān.", "The government said in court that a plan is being made.", "सरकार ने अदालत में कहा कि योजना बन रही है।"],
+   ["Adālatan dyut tsōr haftụ vakhụt.", "The court gave four weeks' time.", "अदालत ने चार हफ़्ते का वक़्त दिया।"],
+   ["Akʸ vakīlan vạnʸ 25 maslụ.", "A lawyer told of 25 problems.", "एक वकील ने 25 मसले बताए।"],
+   ["Āb chhu gandụ gatshān tụ ḍalas nakhụ chhi makān banān.", "The water is getting dirty and buildings are coming up near the lake.", "पानी गंदा हो रहा है और झील के पास मकान बन रहे हैं।"],
+   ["Jajav von, Ḍal chhu Kạshīri hund zuv.", "The judges said Dal is the life of Kashmir.", "जजों ने कहा, डल कश्मीर की जान है।"]]},
+  {"h":["Krikaṭ: 20 khilạ̄ḍʸ āyi tsārnụ.", "Cricket: 20 players were chosen.", "क्रिकेट: 20 खिलाड़ी चुने गए।"],"l":[
+   ["Yim karan Ranjī Ṭrāfī khạ̄trụ taiyārī.", "They will prepare for the Ranji Trophy.", "ये रणजी ट्रॉफ़ी की तैयारी करेंगे।"],
+   ["Pāras Ḍogrā tụ Abdul Samad ti chhi yiman manz.", "Paras Dogra and Abdul Samad are also among them.", "पारस डोगरा और अब्दुल समद भी इनमें हैं।"],
+   ["Tsōran khilạ̄ḍʸan hụnz sehath yiyi gọḍụ vuchhnụ.", "The health of four players will be checked first.", "चार खिलाड़ियों की सेहत पहले देखी जाएगी।"]]},
+  {"h":["Fōnas peṭh frāḍas nish rōziv hōshyār.", "Be careful of cheating on the phone.", "फ़ोन पर ठगी से होशियार रहिए।"],"l":[
+   ["2026 manz gạyi bankan peṭh 384 sāibar hamlụ.", "In 2026 there were 384 cyber attacks on banks.", "2026 में बैंकों पर 384 साइबर हमले हुए।"],
+   ["Yi chhu 2025 khọtụ zyādụ, teli ạ̄sʸ 181.", "This is more than 2025, then there were 181.", "यह 2025 से ज़्यादा है, तब 181 थे।"],
+   ["419 karōḍ rọpayi gạyi nuqsān.", "The loss was 419 crore rupees.", "419 करोड़ रुपये का नुक़सान हुआ।"],
+   ["Yi von sarkāran Dilli manz.", "The government said this in Delhi.", "यह सरकार ने दिल्ली में बताया।"]]},
+  {"h":["Shīn kyāzi chhu pahāḍụ pẹṭhụ vasān?", "Why does snow slide down a mountain?", "बर्फ़ पहाड़ से क्यों खिसकती है?"],"l":[
+   ["Yi vuchh akʸ tahqīqan 2019 kis shīnas manz.", "A study of the 2019 snow looked at this.", "2019 की बर्फ़ पर एक खोज ने यह देखा।"],
+   ["Yeti pahāḍ syọd thọd āsi, tati chhu zyādụ khatrụ.", "Where the mountain is steep and high, there is more danger.", "जहाँ पहाड़ सीधा ऊँचा हो, वहाँ ज़्यादा ख़तरा है।"],
+   ["Tami vạri mūdʸ shīnụ sụ̄tʸ 17 lūkh.", "That year 17 people died because of snow.", "उस साल बर्फ़ से 17 लोगों की मौत हुई।"],
+   ["Tahqīq chhu vanān zi pahāḍan peṭh gatshi zyādụ nazar thāvnʸ.", "The study says the mountains should be watched more.", "खोज कहती है कि पहाड़ों पर ज़्यादा नज़र रखनी चाहिए।"]]}
  ]};
